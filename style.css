@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital@1&display=swap');
+*{
+    font-family: "Ubuntu", serif;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+body{
+    background-image: linear-gradient(to right,#01022d,#000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-image: linear-gradient(to right,#010254a5 15%,#000000c8),url(https://ca-times.brightspotcdn.com/dims4/default/c1a61d9/2147483647/strip/true/crop/3840x2160+0+0/resize/1200x675!/format/webp/quality/80/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F03%2F0d%2F44d557194a8db3da6f4536cc2f30%2Favtr-226.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 90%;
+    width: 90%;
+}
+.container:hover{
+    background-image: linear-gradient(to right,#010254a5 30%,transparent)
+    ,url(https://ca-times.brightspotcdn.com/dims4/default/c1a61d9/2147483647/strip/true/crop/3840x2160+0+0/resize/1200x675!/format/webp/quality/80/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F03%2F0d%2F44d557194a8db3da6f4536cc2f30%2Favtr-226.jpg);
+    background-size: cover;
+    background-position: center;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+    text-decoration: none;
+    font-size: 50px;
+    padding: 0 20px;
+    text-transform: uppercase;
+}
+ul{
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    width:60% ;
+}
+ul a:hover{
+    border-bottom: 2px solid white;
+}
+.content{
+    color: white;
+    width: 30%;
+    margin-top: 200px;
+    padding: 30px;
+}
+h2{
+    text-transform: uppercase;
+    font-size: 120px;
+}
+p{
+    width: 80%;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+button{
+    margin: 10px 0;
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 15px;
+    border: 2px solid white;
+}
+button:hover{
+    color: white;
+    background-color: transparent;
+}
+
+
